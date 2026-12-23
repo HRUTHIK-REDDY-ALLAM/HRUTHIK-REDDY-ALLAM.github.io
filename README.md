@@ -31,12 +31,9 @@ Save a square picture as `assets/img/me.jpg`. In `index.html`, search for `me.jp
 
 The tabs, the Next project button and the Jump to box pick it up by themselves.
 
-## Put it online with GitHub Pages
+## Publish a change
 
-1. On GitHub, create a public repository named `HRUTHIK-REDDY-ALLAM.github.io`.
-2. Upload everything in this folder to it. The `.claude` folder can stay behind: it only holds the setting for previewing the site in the Claude app.
-3. In the repository, open Settings, then Pages, and choose the `main` branch.
+The site is live at https://hruthik-reddy-allam.github.io, served by GitHub Pages from the `main` branch.
+Commit and push to `main`, and the site updates by itself, usually within a few minutes.
 
-The site appears at `https://hruthik-reddy-allam.github.io` after a minute or two.
-Then, near the top of `index.html`, change `assets/share-card.jpg` to its full address, so the picture shows when you share the link:
-`https://hruthik-reddy-allam.github.io/assets/share-card.jpg`
+If the address ever changes, update the `og:image` address near the top of `index.html`, so the picture still shows when you share the link.
